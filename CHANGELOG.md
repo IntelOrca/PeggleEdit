@@ -1,5 +1,10 @@
 # Changelog
 
+## PeggleEdit 5.2.1 (Goldfinch) (TBC)
+
+* [Fix] PeggleEdit crashed as it closed, leaving crash dumps in AppData\Local\CrashDumps
+* [Change] Message boxes and the system's file and folder dialogs open where Windows places them
+
 ## PeggleEdit 5.2.0 (Flamingo) (2026-11-28)
 
 The biggest PeggleEdit release yet: levels are drawn as the game shows them, generators no longer need applying, levels are saved exactly as they were read, and PeggleEdit updates itself.

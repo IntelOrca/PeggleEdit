@@ -43,7 +43,6 @@ namespace IntelOrca.PeggleEdit.Designer
         {
             Instance = this;
 
-            PlatformServices.Current.CentreSystemDialogs();
             InitIdentifierMap();
             InitForm();
             InitChangesTimer();
